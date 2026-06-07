@@ -31,24 +31,6 @@ ANSI 이스케이프 코드를 활용한 컬러 UI, ASCII 아트 몬스터, 타�
 - 타격·피격 시 화면 플래시 이펙트
 - 한글 전각 문자 폭 계산을 통한 UI 정렬
 
-## 빌드 및 실행
-
-### 요구사항
-
-- C++14 이상
-- Windows: Visual Studio 2019+  
-- Linux/macOS: g++ 또는 clang++
-
-### Windows (Visual Studio)
-
-`RPG.sln`을 열고 빌드 후 실행합니다.
-
-### Linux / macOS
-
-```bash
-g++ -std=c++14 -o RPG RPG_source.cpp -pthread
-./RPG
-```
 
 ## 조작 방법
 
